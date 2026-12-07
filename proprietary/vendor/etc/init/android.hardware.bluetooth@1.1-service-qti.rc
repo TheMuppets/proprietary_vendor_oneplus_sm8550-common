@@ -2,8 +2,4 @@ service vendor.bluetooth-1-1-qti /vendor/bin/hw/android.hardware.bluetooth@1.1-s
     class hal
     user bluetooth
     group bluetooth system wakelock oem_2901 net_raw oem_2912
-    capabilities BLOCK_SUSPEND NET_ADMIN
-    #ifdef OPLUS_FEATURE_BTAUDIO_LHDC
-    #ChengJinsheng@Connectivity.BT.A2dp, 2023/11/09, add capabilities for bt hal to set thread rt priority
-    capabilities SYS_NICE
-    #endif /* OPLUS_FEATURE_BTAUDIO_LHDC */
+    capabilities BLOCK_SUSPEND NET_ADMIN SYS_NICE
